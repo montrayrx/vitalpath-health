@@ -27,11 +27,11 @@ Note: `next/font/google` downloads fonts at build time, so builds need internet 
    (drives canonicals, Open Graph, sitemap.xml, robots.txt, JSON-LD).
 3. Check: homepage, /schedule, /texas, /education, /sitemap.xml, /robots.txt.
 4. Search the live site and codebase for any remaining old-brand references.
-5. **Replace the Calendly placeholder** in `components/schedule-widget.jsx`
-   with the real scheduling link before sending public traffic.
+5. Scheduling is connected to the live Calendly link
+   (`https://calendly.com/montympharmd/30min` in `components/schedule-widget.jsx`).
 
 ## Before public launch
-- [ ] Real scheduling link connected (see above)
+- [x] Real scheduling link connected (Calendly)
 - [ ] Replace MedicalBusiness placeholders: NAP, logo, sameAs profiles
 - [ ] Wire article `dateModified` to real content dates
 - [ ] Add per-article `sources` citations

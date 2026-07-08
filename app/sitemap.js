@@ -1,20 +1,37 @@
-import { SITE_URL, ARTICLES, SERVICE_SLUGS } from "@/lib/content";
-
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://liv1healthcare.com";
+const routes = [
+  "",
+  "/texas",
+  "/texas/weight-management",
+  "/texas/metabolic-health",
+  "/texas/longevity",
+  "/texas/peptide-therapy-evaluation",
+  "/education",
+  "/education/what-is-metabolic-health",
+  "/education/labs-for-metabolic-health",
+  "/education/insulin-resistance-explained",
+  "/education/medical-weight-loss-telehealth-texas",
+  "/education/why-weight-regain-happens",
+  "/education/glp-1-questions-to-ask-provider",
+  "/education/what-is-longevity-medicine",
+  "/education/muscle-metabolism-aging",
+  "/education/what-are-peptides",
+  "/education/what-to-know-before-peptide-therapy",
+  "/education/research-peptides-risks",
+  "/education/compounded-medications-safety",
+  "/how-it-works",
+  "/pricing",
+  "/faq",
+  "/safety",
+  "/contact",
+  "/schedule",
+  "/eligibility",
+];
 export default function sitemap() {
-  const now = new Date();
-  const core = [
-    ["/", 1.0], ["/how-it-works", 0.9], ["/eligibility", 0.9],
-    ["/texas", 0.9], ["/education", 0.9],
-    ["/care-categories", 0.8], ["/pricing", 0.8], ["/safety", 0.7],
-    ["/pharmacy-process", 0.7], ["/faq", 0.7], ["/editorial-standards", 0.5],
-    ["/contact", 0.5], ["/privacy", 0.3], ["/terms", 0.3],
-  ];
-  const texas = Object.keys(SERVICE_SLUGS).map((slug) => [`/texas/${slug}`, 0.9]);
-  const articles = ARTICLES.map((a) => [`/education/${a.slug}`, 0.8]);
-  return [...core, ...texas, ...articles].map(([path, priority]) => ({
-    url: SITE_URL + path,
-    lastModified: now,
-    changeFrequency: path.startsWith("/education/") ? "monthly" : "weekly",
-    priority,
+  return routes.map((route) => ({
+    url: `${baseUrl}${route}`,
+    lastModified: new Date(),
+    changeFrequency: route === "" ? "weekly" : "monthly",
+    priority: route === "" ? 1 : route.startsWith("/texas") ? 0.9 : route.startsWith("/education") ? 0.7 : 0.6,
   }));
 }

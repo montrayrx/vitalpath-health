@@ -14,17 +14,9 @@ const NAV_LINKS = [
   ["/pricing", "Pricing"],
   ["/faq", "FAQ"],
 ];
-const DEMO_LINKS = [
-  ["/app/patient", "Patient dashboard"],
-  ["/app/provider", "Provider portal"],
-  ["/app/admin", "Admin dashboard"],
-  ["/pharmacy-process", "Pharmacy process"],
-  ["/schedule", "Scheduling"],
-];
 
 export default function Nav() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [demoOpen, setDemoOpen] = useState(false);
   const pathname = usePathname();
   const link = (to, label) => {
     const active = pathname === to;
@@ -45,18 +37,6 @@ export default function Nav() {
         <nav style={{ display: "flex", gap: 18, marginLeft: "auto", alignItems: "center" }}>
           <div className="vp-desktop-only" style={{ gap: 18, alignItems: "center" }}>
             {NAV_LINKS.map(([to, l]) => link(to, l))}
-            <div style={{ position: "relative" }}>
-              <button onClick={() => setDemoOpen(!demoOpen)} style={{ background: "none", border: `1px solid ${T.border}`, borderRadius: 999, padding: "6px 14px", cursor: "pointer", fontFamily: "inherit", fontSize: 13.5, color: T.slate }}>
-                Demo views ▾
-              </button>
-              {demoOpen && (
-                <div style={{ position: "absolute", right: 0, top: "110%", background: "#fff", border: `1px solid ${T.border}`, borderRadius: 14, padding: 8, display: "grid", minWidth: 190, boxShadow: "0 12px 30px rgba(15,46,76,.10)" }}>
-                  {DEMO_LINKS.map(([to, l]) => (
-                    <Link key={to} href={to} onClick={() => setDemoOpen(false)} style={{ padding: "9px 12px", borderRadius: 8, fontSize: 14, color: T.ink, textDecoration: "none" }}>{l}</Link>
-                  ))}
-                </div>
-              )}
-            </div>
             <LinkBtn href="/eligibility" kind="accent" small>Start eligibility check</LinkBtn>
           </div>
           <button aria-label="Menu" onClick={() => setMobileOpen(!mobileOpen)}
@@ -68,8 +48,6 @@ export default function Nav() {
       {mobileOpen && (
         <div style={{ borderTop: `1px solid ${T.border}`, background: "#fff", padding: "14px 20px 20px", display: "grid", gap: 8 }}>
           {NAV_LINKS.map(([to, l]) => link(to, l))}
-          <div className="vp-mono" style={{ fontSize: 10, color: T.slate, textTransform: "uppercase", marginTop: 8 }}>Demo views</div>
-          {DEMO_LINKS.map(([to, l]) => link(to, l))}
           <LinkBtn href="/eligibility" kind="accent" style={{ marginTop: 8 }}>Start eligibility check</LinkBtn>
         </div>
       )}

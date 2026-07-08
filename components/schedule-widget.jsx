@@ -1,9 +1,8 @@
-/* Production scheduling section — external scheduling link (server component).
-   Replace the Calendly placeholder URL with the real scheduling link before launch. */
+/* Production scheduling section — external scheduling link (server component). */
 import { T } from "@/lib/content";
 import { Eyebrow, H1, Sub, Section, Card, SafetyDisclaimer } from "@/components/ui";
 
-const SCHEDULING_URL = "https://calendly.com/montympharmd/30min"; // TODO: connect real scheduling link before launch
+const SCHEDULING_URL = "https://calendly.com/montympharmd/30min";
 
 export default function ScheduleWidget() {
   return (
@@ -22,8 +21,8 @@ export default function ScheduleWidget() {
             Schedule consult
           </a>
         </div>
-        <div className="vp-mono" style={{ fontSize: 10.5, color: T.slate, textTransform: "uppercase", marginTop: 14 }}>
-          Scheduling link to be connected before launch
+        <div style={{ fontSize: 13, color: T.slate, lineHeight: 1.6, maxWidth: 460, margin: "16px auto 0" }}>
+          Please do not enter personal medical details into the scheduling form. Medical history is collected through the secure intake process.
         </div>
       </Card>
       <Card style={{ marginTop: 16 }}>

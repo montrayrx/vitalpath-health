@@ -1,16 +1,10 @@
-import { SITE_URL } from "@/lib/content";
-
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://liv1healthcare.com";
 export default function robots() {
   return {
-    rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-        // Private/app and transactional flows should not be indexed.
-        disallow: ["/app/", "/intake", "/schedule", "/api/"],
-      },
-    ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
-    // Placeholder: revisit rules with counsel/marketing before launch.
+    rules: {
+      userAgent: "*",
+      allow: "/",
+    },
+    sitemap: `${baseUrl}/sitemap.xml`,
   };
 }
