@@ -12,7 +12,7 @@ export function generateMetadata({ params }) {
   if (!id) return {};
   const d = SERVICE_PAGES[id];
   return {
-    title: { absolute: `${d.seoTitle} | VitalPath Health` },
+    title: { absolute: `${d.seoTitle} | Liv 1 Healthcare` },
     description: d.meta,
     alternates: { canonical: d.route },
     openGraph: { title: d.seoTitle, description: d.meta, url: d.route, type: "website" },

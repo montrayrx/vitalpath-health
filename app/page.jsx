@@ -5,11 +5,11 @@ import FAQAccordion from "@/components/faq-accordion";
 import { FAQ_ITEMS } from "@/lib/content";
 
 export const metadata = {
-  title: "VitalPath Health | Provider-Guided Metabolic Wellness Telehealth in Texas",
-  description: "Provider-guided peptide and metabolic wellness care for Texas adults. Intake, licensed clinician televisit, and a personalized plan if treatment is medically appropriate.",
+  title: "Liv 1 Healthcare | Provider-Guided Metabolic Wellness Telehealth in Texas",
+  description: "Provider-guided metabolic wellness and peptide-related care for Texas adults. Intake, licensed clinician televisit, and a personalized plan if treatment is medically appropriate.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "VitalPath Health | Provider-Guided Metabolic Wellness Telehealth in Texas",
+    title: "Liv 1 Healthcare | Provider-Guided Metabolic Wellness Telehealth in Texas",
     description: "Complete an intake, meet with a licensed clinician, and receive a personalized care plan if treatment is medically appropriate.",
     url: "/",
   },
@@ -21,7 +21,7 @@ export default function HomePage() {
       <Section wide style={{ paddingTop: 64, paddingBottom: 30 }}>
         <div style={{ maxWidth: 780 }}>
           <Eyebrow>Texas-first cash-pay telehealth · Licensed provider review</Eyebrow>
-          <H1>Provider-guided peptide and metabolic wellness care, <em style={{ color: T.teal }}>from home.</em></H1>
+          <H1>Provider-guided metabolic wellness and peptide-related care, <em style={{ color: T.teal }}>from home.</em></H1>
           <Sub>Complete an intake, meet with a licensed clinician, and receive a personalized care plan if treatment is medically appropriate. No automatic prescriptions — every plan starts with a real medical review. Currently serving adults in Texas.</Sub>
           <div style={{ display: "flex", gap: 12, marginTop: 26, flexWrap: "wrap", alignItems: "center" }}>
             <LinkBtn href="/eligibility" kind="accent">Start eligibility check</LinkBtn>

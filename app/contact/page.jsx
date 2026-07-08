@@ -4,9 +4,9 @@ import ContactForm from "@/components/contact-form";
 
 export const metadata = {
   title: "Contact Support",
-  description: "Contact VitalPath Health support for scheduling, billing, and platform questions. Medical questions route to your care team. Emergencies: call 911.",
+  description: "Contact Liv 1 Healthcare support for scheduling, billing, and platform questions. Medical questions route to your care team. Emergencies: call 911.",
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Contact | VitalPath Health", description: "Support for scheduling, billing, and platform questions.", url: "/contact" },
+  openGraph: { title: "Contact | Liv 1 Healthcare", description: "Support for scheduling, billing, and platform questions.", url: "/contact" },
 };
 
 const trail = [["/", "Home"], [null, "Contact"]];

@@ -6,7 +6,7 @@ export const metadata = {
   title: "Pharmacy Fulfillment Process: After a Prescription",
   description: "What happens if a prescription is issued: licensed pharmacy verification, transparent pricing before payment, cold-chain shipping, and quality standards.",
   alternates: { canonical: "/pharmacy-process" },
-  openGraph: { title: "Pharmacy Fulfillment Process | VitalPath Health", description: "Independent pharmacy verification, transparent pricing, and quality standards.", url: "/pharmacy-process" },
+  openGraph: { title: "Pharmacy Fulfillment Process | Liv 1 Healthcare", description: "Independent pharmacy verification, transparent pricing, and quality standards.", url: "/pharmacy-process" },
 };
 
 const trail = [["/", "Home"], [null, "Pharmacy fulfillment"]];
@@ -18,7 +18,7 @@ export default function PharmacyPage() {
       <Breadcrumbs trail={trail} />
       <Eyebrow>Pharmacy fulfillment process</Eyebrow>
       <H1 style={{ fontSize: "clamp(28px,4.5vw,44px)" }}>What happens after a prescription — if one is issued</H1>
-      <Sub>VitalPath never dispenses medication. If your provider issues a prescription, it is transmitted to a licensed compounding pharmacy, which performs its own independent verification before anything ships.</Sub>
+      <Sub>Liv 1 Healthcare never dispenses medication. If your provider issues a prescription, it is transmitted to a licensed compounding pharmacy, which performs its own independent verification before anything ships.</Sub>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 18, marginTop: 28 }}>
         <Card>
           <div className="vp-mono" style={{ fontSize: 11, color: T.teal, textTransform: "uppercase", marginBottom: 16 }}>Referral status tracker · demo</div>

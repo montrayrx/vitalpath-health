@@ -14,7 +14,7 @@ export function generateMetadata({ params }) {
   if (!a) return {};
   const url = `/education/${a.slug}`;
   return {
-    title: { absolute: `${a.seoTitle} | VitalPath Health` },
+    title: { absolute: `${a.seoTitle} | Liv 1 Healthcare` },
     description: a.meta,
     alternates: { canonical: url },
     openGraph: { title: a.seoTitle, description: a.meta, url, type: "article" },
@@ -35,8 +35,8 @@ export default function ArticlePage({ params }) {
     mainEntityOfPage: SITE_URL + url,
     author: { "@type": "Organization", name: `${SITE_NAME} Editorial Team` },
     publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-    dateModified: "2026-07-01", // Placeholder: wire to CMS last-updated date.
-    // Placeholder: add medical reviewer as `reviewedBy` Person with credentials.
+    dateModified: "2026-07-01",
+    reviewedBy: { "@type": "Person", name: "Monty McMinn", honorificSuffix: "PharmD", jobTitle: "Pharmacist" },
   };
   return (
     <Section style={{ maxWidth: 780 }}>
@@ -47,13 +47,16 @@ export default function ArticlePage({ params }) {
       <Eyebrow>Education · {a.cluster}</Eyebrow>
       <H1 style={{ fontSize: "clamp(28px,4.5vw,42px)" }}>{a.h1}</H1>
       <div style={{ display: "flex", flexWrap: "wrap", gap: "6px 16px", marginTop: 14, fontSize: 12.5, color: T.slate, alignItems: "center" }}>
-        <span>By <b style={{ color: T.navy }}>VitalPath Health Editorial Team</b></span>
+        <span>By <b style={{ color: T.navy }}>Liv 1 Healthcare Editorial Team</b></span>
         <span>·</span>
-        <span>Medically reviewed by <span className="vp-mono" style={{ fontSize: 11 }}>[Reviewer name, credentials — placeholder]</span></span>
+        <span>Clinically reviewed by <b style={{ color: T.navy }}>Monty McMinn, PharmD</b></span>
         <span>·</span>
-        <span>Last updated: July 2026 <span className="vp-mono" style={{ fontSize: 10 }}>(placeholder)</span></span>
+        <span>Last updated: July 2026</span>
         <span>·</span>
         <Link href="/editorial-standards" style={{ fontSize: 12.5, color: T.teal, textDecoration: "none" }}>How we review content</Link>
+      </div>
+      <div style={{ marginTop: 10, fontSize: 12.5, color: T.slate, lineHeight: 1.6, fontStyle: "italic" }}>
+        Liv 1 Healthcare education is designed for general informational purposes and does not replace individualized medical advice, diagnosis, or treatment.
       </div>
       <Sub style={{ fontSize: 16.5 }}>{a.intro}</Sub>
       <SoftCTA />
@@ -89,10 +92,18 @@ export default function ArticlePage({ params }) {
         <H2 style={{ fontSize: 25 }}>Frequently asked questions</H2>
         <div style={{ marginTop: 14 }}><FAQAccordion items={a.faqs} /></div>
       </div>
-      <Card pad={18} style={{ marginTop: 22 }}>
-        <div className="vp-mono" style={{ fontSize: 10.5, color: T.slate, textTransform: "uppercase", marginBottom: 8 }}>Sources</div>
-        <div style={{ fontSize: 13, color: T.slate, lineHeight: 1.7 }}>Peer-reviewed and authoritative sources to be cited here before publication (placeholder). Content limitations: this article is general education, not medical advice, and cannot account for your individual history.</div>
-      </Card>
+      {a.sources?.length > 0 && (
+        <Card pad={18} style={{ marginTop: 22 }}>
+          <div className="vp-mono" style={{ fontSize: 10.5, color: T.slate, textTransform: "uppercase", marginBottom: 8 }}>Sources</div>
+          <ul style={{ margin: 0, paddingLeft: 18, fontSize: 13, color: T.slate, lineHeight: 1.8 }}>
+            {a.sources.map((src) => (
+              <li key={src.url}>
+                <a href={src.url} target="_blank" rel="noopener noreferrer" style={{ color: T.teal }}>{src.label}</a>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
       <RelatedLinks items={[...a.related, ["education", "Education hub"], ["how", "How it works"], ["safety", "Safety & review"], ["pricing", "Pricing"]]} />
       <Card style={{ background: T.navy, border: "none", textAlign: "center", padding: "34px 24px", marginTop: 24 }}>
         <div className="vp-display" style={{ fontSize: 26, color: "#fff" }}>Ready for a real evaluation?</div>

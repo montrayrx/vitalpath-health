@@ -6,7 +6,7 @@ export const metadata = {
   title: "FAQ: Prescriptions, Pricing, and How Care Works",
   description: "Honest answers: prescriptions are never guaranteed, compounded medications are not FDA-approved, cash-pay pricing, state availability, and stopping therapy.",
   alternates: { canonical: "/faq" },
-  openGraph: { title: "FAQ | VitalPath Health", description: "Honest answers before you begin.", url: "/faq" },
+  openGraph: { title: "FAQ | Liv 1 Healthcare", description: "Honest answers before you begin.", url: "/faq" },
 };
 
 const trail = [["/", "Home"], [null, "FAQ"]];

@@ -1,39 +1,39 @@
-"use client";
-import { useState } from "react";
-import { useRouter } from "next/navigation";
+/* Production scheduling section — external scheduling link (server component).
+   Replace the Calendly placeholder URL with the real scheduling link before launch. */
 import { T } from "@/lib/content";
-import { Eyebrow, H1, Sub, Section, Card, Btn, SafetyDisclaimer } from "@/components/ui";
+import { Eyebrow, H1, Sub, Section, Card, SafetyDisclaimer } from "@/components/ui";
+
+const SCHEDULING_URL = "https://calendly.com/replace-this-link"; // TODO: connect real scheduling link before launch
 
 export default function ScheduleWidget() {
-  const router = useRouter();
-  const [day, setDay] = useState(null);
-  const [slot, setSlot] = useState(null);
-  const days = ["Wed Jul 8", "Thu Jul 9", "Fri Jul 10", "Sat Jul 11", "Mon Jul 13"];
-  const slots = ["8:30 AM", "10:00 AM", "12:15 PM", "3:45 PM", "5:30 PM", "7:00 PM"];
   return (
-    <Section style={{ maxWidth: 780 }}>
-      <Eyebrow>Provider visit scheduling · mockup</Eyebrow>
+    <Section style={{ maxWidth: 720 }}>
+      <Eyebrow>Provider visit scheduling</Eyebrow>
       <H1 style={{ fontSize: "clamp(28px,4vw,40px)" }}>Book your telehealth visit</H1>
-      <Sub>A 20–30 minute secure video visit with a clinician licensed in your state. <span className="vp-mono" style={{ fontSize: 11, textTransform: "uppercase", color: T.teal }}>Scheduling & video · placeholder integrations</span></Sub>
-      <Card style={{ marginTop: 26 }}>
-        <div style={{ fontWeight: 700, color: T.navy, marginBottom: 12 }}>1 · Pick a day</div>
-        <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-          {days.map((d) => (
-            <button key={d} onClick={() => setDay(d)} style={{ padding: "10px 16px", borderRadius: 12, border: `1px solid ${day === d ? T.teal : T.border}`, background: day === d ? T.tealTint : "#fff", cursor: "pointer", fontFamily: "inherit", fontSize: 14, fontWeight: 600, color: T.navy }}>{d}</button>
-          ))}
+      <Sub>Schedule a secure visit with a licensed clinician. Visit availability depends on Texas licensure, provider availability, and clinical appropriateness.</Sub>
+      <Card style={{ marginTop: 26, textAlign: "center", padding: "36px 26px" }}>
+        <div className="vp-display" style={{ fontSize: 24, color: T.navy }}>Initial televisit — $149, cash-pay</div>
+        <p style={{ fontSize: 14.5, color: T.slate, lineHeight: 1.65, maxWidth: 480, margin: "12px auto 0" }}>
+          Your visit is a medical evaluation, not a guaranteed prescription. Prescription treatments are available only if a licensed provider determines they are medically appropriate after reviewing your intake and completing a consultation.
+        </p>
+        <div style={{ marginTop: 22 }}>
+          <a href={SCHEDULING_URL} target="_blank" rel="noopener noreferrer" className="vp-btn"
+            style={{ display: "inline-block", borderRadius: 999, padding: "13px 26px", fontSize: 15.5, fontWeight: 600, background: T.teal, color: "#fff", textDecoration: "none" }}>
+            Schedule consult
+          </a>
         </div>
-        <div style={{ fontWeight: 700, color: T.navy, margin: "22px 0 12px" }}>2 · Pick a time</div>
-        <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-          {slots.map((s) => (
-            <button key={s} onClick={() => setSlot(s)} style={{ padding: "10px 16px", borderRadius: 12, border: `1px solid ${slot === s ? T.teal : T.border}`, background: slot === s ? T.tealTint : "#fff", cursor: "pointer", fontFamily: "inherit", fontSize: 14, color: T.navy }}>{s}</button>
-          ))}
+        <div className="vp-mono" style={{ fontSize: 10.5, color: T.slate, textTransform: "uppercase", marginTop: 14 }}>
+          Scheduling link to be connected before launch
         </div>
-        <div style={{ marginTop: 22, display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
-          <Btn kind="accent" disabled={!(day && slot)} onClick={() => router.push("/app/patient")}>
-            Confirm visit — $149 <span style={{ fontWeight: 400, opacity: .85 }}>(cash-pay)</span>
-          </Btn>
-          <span className="vp-mono" style={{ fontSize: 10.5, color: T.slate, textTransform: "uppercase" }}>Payment · placeholder integration</span>
-        </div>
+      </Card>
+      <Card style={{ marginTop: 16 }}>
+        <div className="vp-mono" style={{ fontSize: 11, color: T.teal, textTransform: "uppercase", marginBottom: 12 }}>Before you book</div>
+        <ul style={{ margin: 0, paddingLeft: 18, fontSize: 14.5, color: T.ink, lineHeight: 1.8 }}>
+          <li>You must be an adult physically located in Texas at the time of your visit.</li>
+          <li>Complete the eligibility check and medical intake first so your clinician can review your history.</li>
+          <li>Have a list of your current medications, supplements, and allergies ready.</li>
+          <li>Recent labs (last 12 months) are helpful but not required to book.</li>
+        </ul>
       </Card>
       <SafetyDisclaimer style={{ marginTop: 20 }} title="Before your visit" />
     </Section>

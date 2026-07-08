@@ -3,15 +3,15 @@ import { Eyebrow, H1, Sub, Section, Card, SafetyDisclaimer, Breadcrumbs, JsonLd,
 
 export const metadata = {
   title: "How We Review Content: Editorial Standards",
-  description: "Every VitalPath education article is medically reviewed, sourced, dated, and screened against a prohibited-claims list before publication.",
+  description: "Every Liv 1 Healthcare education article is clinically reviewed by a PharmD, sourced, dated, and screened against a prohibited-claims list before publication.",
   alternates: { canonical: "/editorial-standards" },
-  openGraph: { title: "Editorial Standards | VitalPath Health", description: "How our educational content is written, reviewed, and compliance-checked.", url: "/editorial-standards" },
+  openGraph: { title: "Editorial Standards | Liv 1 Healthcare", description: "How our educational content is written, reviewed, and compliance-checked.", url: "/editorial-standards" },
 };
 
 const trail = [["/", "Home"], ["/education", "Education"], [null, "How we review content"]];
 const ITEMS = [
-  ["Written for clarity, not conversion", "Articles are authored by the VitalPath Health Editorial Team to inform decisions — they never guarantee outcomes or present medication as the default answer."],
-  ["Medically reviewed", "Each article is reviewed by a licensed clinician (reviewer name and credentials displayed on the article — placeholder pre-launch) before publication and at least annually thereafter."],
+  ["Written for clarity, not conversion", "Articles are authored by the Liv 1 Healthcare Editorial Team to inform decisions — they never guarantee outcomes or present medication as the default answer."],
+  ["Clinically reviewed", "Each article is clinically reviewed by Monty McMinn, PharmD, before publication and at least annually thereafter. Reviewer credentials are displayed on every article."],
   ["Sourced and dated", "Claims are supported by peer-reviewed or authoritative sources listed on each article, and every article displays its last-updated date."],
   ["Compliance-checked", "Content is screened against our prohibited-claims list: no promised prescriptions or outcomes, no FDA-approval claims for compounded medications, no dosing protocols, and no disease-cure claims."],
 ];

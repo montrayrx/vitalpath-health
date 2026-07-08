@@ -5,7 +5,7 @@ export const metadata = {
   title: "Pricing: Transparent Cash-Pay Telehealth Fees",
   description: "Transparent cash-pay pricing: free eligibility check, $149 initial televisit, $79 follow-ups. Medication, if prescribed, is priced separately by the pharmacy.",
   alternates: { canonical: "/pricing" },
-  openGraph: { title: "Pricing | VitalPath Health", description: "Transparent cash-pay pricing for each step of care.", url: "/pricing" },
+  openGraph: { title: "Pricing | Liv 1 Healthcare", description: "Transparent cash-pay pricing for each step of care.", url: "/pricing" },
 };
 
 const trail = [["/", "Home"], [null, "Pricing"]];

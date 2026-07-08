@@ -5,7 +5,7 @@ export const metadata = {
   title: "How It Works: Intake, Televisit, Provider Decision",
   description: "Five steps to provider-guided metabolic wellness care: intake, televisit, independent provider decision, licensed pharmacy fulfillment, and follow-up.",
   alternates: { canonical: "/how-it-works" },
-  openGraph: { title: "How VitalPath Health Works", description: "Intake → Televisit → Provider decision → Pharmacy fulfillment → Follow-up.", url: "/how-it-works" },
+  openGraph: { title: "How Liv 1 Healthcare Works", description: "Intake → Televisit → Provider decision → Pharmacy fulfillment → Follow-up.", url: "/how-it-works" },
 };
 
 const trail = [["/", "Home"], [null, "How it works"]];

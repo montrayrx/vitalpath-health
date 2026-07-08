@@ -2,7 +2,7 @@ import { Instrument_Serif, Figtree, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/nav";
 import Footer from "@/components/footer";
-import { DemoBanner, JsonLd } from "@/components/ui";
+import { JsonLd } from "@/components/ui";
 import { SITE_URL, SITE_NAME } from "@/lib/content";
 
 const display = Instrument_Serif({ weight: "400", style: ["normal", "italic"], subsets: ["latin"], variable: "--font-display" });
@@ -12,11 +12,11 @@ const mono = IBM_Plex_Mono({ weight: ["400", "500"], subsets: ["latin"], variabl
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "VitalPath Health | Provider-Guided Metabolic Wellness Telehealth in Texas",
-    template: "%s | VitalPath Health",
+    default: "Liv 1 Healthcare | Provider-Guided Metabolic Wellness Telehealth in Texas",
+    template: "%s | Liv 1 Healthcare",
   },
   description:
-    "Provider-guided peptide and metabolic wellness care for Texas adults. Complete an intake, meet a licensed clinician, and receive a personalized plan if treatment is medically appropriate.",
+    "Provider-guided metabolic wellness and peptide-related care for Texas adults. Complete an intake, meet a licensed clinician, and receive a personalized plan if treatment is medically appropriate.",
   openGraph: {
     siteName: SITE_NAME,
     type: "website",
@@ -41,7 +41,6 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable}`}>
       <body>
         <JsonLd data={orgLd} />
-        <DemoBanner />
         <Nav />
         <main>{children}</main>
         <Footer />

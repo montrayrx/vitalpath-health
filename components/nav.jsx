@@ -39,8 +39,8 @@ export default function Nav() {
     <header style={{ position: "sticky", top: 0, zIndex: 50, background: "rgba(255,255,255,.94)", backdropFilter: "blur(8px)", borderBottom: `1px solid ${T.border}` }}>
       <div style={{ maxWidth: 1180, margin: "0 auto", padding: "12px 20px", display: "flex", alignItems: "center", gap: 20 }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", gap: 9, textDecoration: "none" }}>
-          <span aria-hidden style={{ width: 26, height: 26, borderRadius: 8, background: T.navy, color: "#fff", display: "grid", placeItems: "center", fontSize: 13, fontWeight: 700 }}>V</span>
-          <span className="vp-display" style={{ fontSize: 21, color: T.navy }}>VitalPath <em style={{ color: T.teal }}>Health</em></span>
+          <span aria-hidden style={{ minWidth: 26, height: 26, padding: "0 5px", borderRadius: 8, background: T.navy, color: "#fff", display: "grid", placeItems: "center", fontSize: 12, fontWeight: 700, letterSpacing: ".02em" }}>L1</span>
+          <span className="vp-display" style={{ fontSize: 21, color: T.navy }}>Liv 1 <em style={{ color: T.teal }}>Healthcare</em></span>
         </Link>
         <nav style={{ display: "flex", gap: 18, marginLeft: "auto", alignItems: "center" }}>
           <div className="vp-desktop-only" style={{ gap: 18, alignItems: "center" }}>

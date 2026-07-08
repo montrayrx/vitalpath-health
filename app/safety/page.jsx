@@ -5,7 +5,7 @@ export const metadata = {
   title: "Safety & Medical Review Standards",
   description: "How medical decisions are made: structured screening, contraindication flags, five possible outcomes, lab requirements, and honest advertising standards.",
   alternates: { canonical: "/safety" },
-  openGraph: { title: "Safety & Medical Review | VitalPath Health", description: "Built around the provider's judgment — not around a sale.", url: "/safety" },
+  openGraph: { title: "Safety & Medical Review | Liv 1 Healthcare", description: "Built around the provider's judgment — not around a sale.", url: "/safety" },
 };
 
 const trail = [["/", "Home"], [null, "Safety & medical review"]];

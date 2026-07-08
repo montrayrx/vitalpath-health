@@ -3,10 +3,10 @@ import { T, CLUSTERS, FEATURED, href } from "@/lib/content";
 import { Eyebrow, H1, H2, Sub, Section, Card, Chip, LinkBtn, Breadcrumbs, TexasAvailability, JsonLd, breadcrumbLd } from "@/components/ui";
 
 export const metadata = {
-  title: { absolute: "Metabolic Health, Longevity, Weight Management & Peptide Education | VitalPath Health" },
+  title: { absolute: "Metabolic Health, Longevity, Weight Management & Peptide Education | Liv 1 Healthcare" },
   description: "Clear, cautious education on metabolic health, medical weight management, longevity care, compounded medications, and provider-guided peptide evaluations for adults in Texas.",
   alternates: { canonical: "/education" },
-  openGraph: { title: "Learn Before You Start | VitalPath Health Education", description: "Evidence-aware education on metabolic health, weight management, longevity, compounded medications, and provider-guided care.", url: "/education" },
+  openGraph: { title: "Learn Before You Start | Liv 1 Healthcare Education", description: "Evidence-aware education on metabolic health, weight management, longevity, compounded medications, and provider-guided care.", url: "/education" },
 };
 
 const trail = [["/", "Home"], [null, "Education"]];

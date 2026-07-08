@@ -67,12 +67,6 @@ export const Section = ({ children, style, wide, id }) => (
   <section id={id} style={{ maxWidth: wide ? 1180 : 1040, margin: "0 auto", padding: "56px 20px", ...style }}>{children}</section>
 );
 
-export const DemoBanner = () => (
-  <div className="vp-mono" style={{ background: T.navy, color: "#B9CBDD", fontSize: 10.5, textAlign: "center", padding: "7px 12px", textTransform: "uppercase" }}>
-    Pre-launch preview · Placeholder data only · Do not enter real health information
-  </div>
-);
-
 /* Signature: Care Pathway rail — step 3 (provider decision) always emphasized */
 export const PathwayRail = ({ active = -1, compact }) => (
   <div style={{ display: "flex", alignItems: "flex-start", gap: 0, overflowX: "auto", paddingBottom: 4 }}>
@@ -144,7 +138,7 @@ export const TexasAvailability = ({ style }) => (
   <Card style={{ background: "#F3F7F9", border: "none", ...style }}>
     <div className="vp-mono" style={{ fontSize: 11, color: T.teal, textTransform: "uppercase", marginBottom: 10 }}>Texas availability</div>
     <p style={{ margin: 0, fontSize: 14, color: T.ink, lineHeight: 1.65 }}>
-      VitalPath currently focuses on adults located in Texas. Telehealth visits are conducted by clinicians licensed in Texas, and visit availability depends on provider licensure, state law, and clinical appropriateness. Serving patients across the state, including Dallas–Fort Worth, Houston, Austin, San Antonio, and El Paso <span className="vp-mono" style={{ fontSize: 10, textTransform: "uppercase", color: T.slate }}>(cities-served placeholder)</span>.
+      Liv 1 Healthcare currently focuses on adults located in Texas. Telehealth visits are conducted by clinicians licensed in Texas, and visit availability depends on provider licensure, state law, provider availability, and clinical appropriateness. Serving adults across Texas, including Dallas–Fort Worth, Houston, Austin, San Antonio, and El Paso, subject to provider availability.
     </p>
     <div style={{ marginTop: 12 }}>
       <LinkBtn href="/texas" kind="text" small>Texas care overview →</LinkBtn>

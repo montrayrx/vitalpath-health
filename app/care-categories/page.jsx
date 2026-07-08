@@ -5,7 +5,7 @@ export const metadata = {
   title: "Treatment Categories: Provider-Reviewed Areas of Care",
   description: "Educational care areas — weight management, metabolic health, recovery, healthy aging, performance — reviewed by licensed clinicians. Not a product catalog.",
   alternates: { canonical: "/care-categories" },
-  openGraph: { title: "Treatment Categories | VitalPath Health", description: "Educational care areas reviewed by licensed clinicians — not a product catalog.", url: "/care-categories" },
+  openGraph: { title: "Treatment Categories | Liv 1 Healthcare", description: "Educational care areas reviewed by licensed clinicians — not a product catalog.", url: "/care-categories" },
 };
 
 const trail = [["/", "Home"], [null, "Care categories"]];
