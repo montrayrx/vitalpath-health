@@ -3,7 +3,7 @@
 import { T } from "@/lib/content";
 import { Eyebrow, H1, Sub, Section, Card, SafetyDisclaimer } from "@/components/ui";
 
-const SCHEDULING_URL = "https://calendly.com/replace-this-link"; // TODO: connect real scheduling link before launch
+const SCHEDULING_URL = "https://calendly.com/montympharmd/30min"; // TODO: connect real scheduling link before launch
 
 export default function ScheduleWidget() {
   return (
